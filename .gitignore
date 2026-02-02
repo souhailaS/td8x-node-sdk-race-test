@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.csv
+*.txt
+*.json
+*.png
+!package.json
+!tsconfig.json
+.env
